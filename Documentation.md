@@ -47,11 +47,14 @@ Cow Models: https://elbolilloduro.itch.io/animals-low-poly?download
 
 # The Process
 
-###Setup
+### Setup
 
 The first step I undertook was making the project visually distinct from the normal SmartBoats project. To do this I envisioned the experiment as a field of grazing cows searching for haybales. The Gas Zones would be large transparent bubbles within the field that would house different poisonous haybales. I reskinned the boats using models found online and changed the material color of the floor for the grass.
 
+I also made 2 seperate scenes, one with 4 small Gas Spheres spread across the field and another with 1 large Gas Sphere in the middle.
+
 ![image](https://github.com/user-attachments/assets/161d8a23-01e3-40e2-9ac7-c414fef5425d)
+![image](https://github.com/user-attachments/assets/d1903785-24fc-4ec0-8493-1b861204cc4f)
 
 
 
