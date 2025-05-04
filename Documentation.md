@@ -2,9 +2,7 @@
 
 For this assignment I'd been tasked with learning about repetitious algorithm training. To give us a starting point @YvensFaos, a lecturer from Creative Media and Game Technologies at Saxion University of Applied Sciences, has constructed a simulation of boats and pirates that evolve through generations. These actors are both trying their best to gain as many points as possible within their environments. After every simulated run the best of them, judged by the points system, is used to evolve the species forward.
 
-
-***
-
+##
 
 ### New Additions & Objectives 
 
@@ -38,6 +36,25 @@ Other values collected include:
  * **Item Weights** (Box, GasBox and other Cows)
 
 Agents were then evaluated based on a fitness function that took into account both the number of boxes collected and their survival time. Using this number the best performing agents were selected for evolution into the next generation, including slight modifications to encourage diversity.
+
+
+### References
+
+Cow Models: https://elbolilloduro.itch.io/animals-low-poly?download
+
+
+
+
+# The Process
+
+###Setup
+
+The first step I undertook was making the project visually distinct from the normal SmartBoats project. To do this I envisioned the experiment as a field of grazing cows searching for haybales. The Gas Zones would be large transparent bubbles within the field that would house different poisonous haybales. I reskinned the boats using models found online and changed the material color of the floor for the grass.
+
+![image](https://github.com/user-attachments/assets/161d8a23-01e3-40e2-9ac7-c414fef5425d)
+
+
+
 
 ### Results
 
