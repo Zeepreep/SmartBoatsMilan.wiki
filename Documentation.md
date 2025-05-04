@@ -1,6 +1,6 @@
 # Smart Boats - Training an Algorithm
 
-For this assignment I'd been tasked with learning about repetitious algorithm training. To give us a starting point @YvensFaos, a lecturer from Creative Media and Game Technologies at Saxion University of Applied Sciences, has constructed a simulation of boats and pirates that evolve through generations. These actors are both trying their best to gain as many points as possible within their environments. After every simulated run the best of them, judged by the points system, is used to evolve the species forward.
+For this assignment I'd been tasked with learning about repetitious algorithm training. To give us a starting point [@YvensFaos](https://github.com/YvensFaos/SmartBoats), a lecturer from Creative Media and Game Technologies at Saxion University of Applied Sciences, has constructed a simulation of boats and pirates that evolve through generations. These actors are both trying their best to gain as many points as possible within their environments. After every simulated run the best of them, judged by the points system, is used to evolve the species forward.
 
 ##
 
@@ -84,7 +84,34 @@ Penalizes agents who risk gas zones with no payoff
 
 
 
-### Results
+# Results
+
+## Fitness over Generations
+
+The fitness progression of the agents was tracked for both setups:
+ * MultiBubbles Scene (4 GasSpheres spread out)
+ * OneBubble Scene (1 large GasSphere in the center)
+
+The following graphs show both the highest fitness during the generation as well as the average fitness at the time over 372 rounds of training.
+
+![MultiBubbles graph372](https://github.com/user-attachments/assets/82ec44f5-41b2-4042-96da-81aed1f177ca)
+![OneBubble graph372](https://github.com/user-attachments/assets/831a2ef1-9cc2-43d8-9920-6c4620343661)
+
+
+**MultiBubbles**
+ * **Winners** (orange): The fitness is high early on, but there is no clear sign of evolution or skill ceiling being reached. Drops start to appear regularly after ~100 generations.
+
+ * **Average** (blue): Very low and stable. They do not come close to the winner's fitness values at any time.
+
+**OneBubble**
+ * **Winners** (blue): Starts spiky, but clearly rises over time. After gen ~150 especially more consistent high fitness is visible.
+
+ * **Average** (green): They have slight but noticable growth. The agents are learning more as a whole, meaning they are slightly evolving, but still can not compare to the winners.
+
+
+
+
+## Pattern Recognition
 
 After extensive testing, multiple distinct patterns emerged:
 
