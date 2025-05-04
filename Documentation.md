@@ -3,6 +3,9 @@
 For this assignment I'd been tasked with learning about repetitious algorithm training. To give us a starting point @YvensFaos, a lecturer from Creative Media and Game Technologies at Saxion University of Applied Sciences, has constructed a simulation of boats and pirates that evolve through generations. These actors are both trying their best to gain as many points as possible within their environments. After every simulated run the best of them, judged by the points system, is used to evolve the species forward.
 
 
+***
+
+
 ### New Additions & Objectives 
 
 
