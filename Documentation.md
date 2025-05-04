@@ -9,8 +9,8 @@ The task I had set for myself was seeing how these actors would act when present
 
 To do this I introduced 2 new elements into the environment. 
 
-* The first is the 'Gas Sphere', this is the poisonous enviroment that damages the actors every second. 
-* The second are the 'Gas Boxes', these boxes spawn in large amounts within the gas sphere, but act the same as regular boxes.
+* The 'Gas Sphere', this is a hazardous zone that inflicts damage to the agents within it's bounds every second.
+* The 'Gas Boxes', boxes that spawn exclusively within the Gas Sphere, function identically to regular boxes.
 
 ### Justification
 
