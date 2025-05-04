@@ -1,6 +1,6 @@
 # Smart Boats - Training an Algorithm
 
-For this assignment I'd been tasked with learning about repetitious algorithm training. To give us a starting point [@YvensFaos](https://github.com/YvensFaos/SmartBoats), a lecturer from Creative Media and Game Technologies at Saxion University of Applied Sciences, has constructed a simulation of boats and pirates that evolve through generations. These actors are both trying their best to gain as many points as possible within their environments. After every simulated run the best of them, judged by the points system, is used to evolve the species forward.
+For this project my goal was learning about repetitious algorithm training. To give us a starting point [@YvensFaos](https://github.com/YvensFaos/SmartBoats), a lecturer from Creative Media and Game Technologies at Saxion University of Applied Sciences, has constructed a simulation of boats and pirates that evolve through generations. These actors are both trying their best to gain as many points as possible within their environments. After every simulated run the best of them, judged by the points system, is used to evolve the species forward.
 
 ##
 
@@ -56,6 +56,15 @@ I also made 2 seperate scenes, one with 4 small Gas Spheres spread across the fi
 ##
 ![OneSphere](https://github.com/user-attachments/assets/e56cbb17-0078-451e-88bf-08b6717997c4)
 ![MultiSpheres](https://github.com/user-attachments/assets/56825b46-8ee6-4af7-912f-c7e3c063aa13)
+##
+
+Within these scenes the values are identical.
+ * **300 Regular Boxes**
+ * **174 Gas Boxes**
+ * **125 Cows**
+ * **3.5 Mutation Factor**
+ * **35% Mutation Chance**
+
 ##
 
 
