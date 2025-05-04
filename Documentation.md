@@ -33,3 +33,15 @@ Other values collected include:
  * Speed
  * Sight
  * Item Weights (Box, GasBox and other Cows)
+
+Agents were then evaluated based on a fitness function that took into account both the number of boxes collected and their survival time. Using this number the best performing agents were selected for evolution into the next generation, including slight modifications to encourage diversity.
+
+### Results
+
+After extensive testing, multiple distinct patterns emerged:
+
+ * **Avoiders:** Agents that consistently avoided the Gas Sphere and the Gas Boxes. They heavily prioritzed survival over rewards. These were distinct by their high health value and low collected boxes.
+ * **Risk Takers:** Agents that valued collectables over their own life. Seeing the Gas Sphere as traversable but dangerous. These were often the winners since they had the best possibility to gain high point totals.
+ * **Balanced Agents:** Agents that experienced the Gas Sphere, but didn't take much advantage of the possible rewards. Escaping the area quickly to achieve a balance between survival and their point total.
+
+These patterns were often indicitive of where the species was going as a whole. Sometimes adapting drastically to whichever pattern was seen as successful at the time.
