@@ -25,14 +25,14 @@ To see how agents would adapt to foreign environments, the main focus was the ag
 The Gas Sphere inflicted 10 damage per second while the agent was inside, with the agents having a total of 100 health. This means they should have enough time within the Gas Sphere to grab the Gas Boxes and retreat.
 
 The primary values recorded for each agent were:
- * Survival Time: The time the agent was inside of the Gas Zone.
- * Health Remaining: Health points at the end of the simulation.
- * Gas Boxes Collected: Number of Gas Boxes retrieved.
+ * **Survival Time:** The time the agent was inside of the Gas Zone.
+ * **Health Remaining:** Health points at the end of the simulation.
+ * **Gas Boxes Collected:** Number of Gas Boxes retrieved.
 
 Other values collected include:
- * Speed
- * Sight
- * Item Weights (Box, GasBox and other Cows)
+ * **Speed**
+ * **Sight**
+ * **Item Weights** (Box, GasBox and other Cows)
 
 Agents were then evaluated based on a fitness function that took into account both the number of boxes collected and their survival time. Using this number the best performing agents were selected for evolution into the next generation, including slight modifications to encourage diversity.
 
