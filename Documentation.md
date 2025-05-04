@@ -17,3 +17,19 @@ The task I had set for myself was seeing how these actors would act when present
 ### Justification
 
 Evolutionary algorithms are a fascinating element of artificial intelligence, specifcally in my field of Game Development they are incredibly useful to train Non-Player Characters (NPCs). Using algorithms to train more dynamic and responsive NPCs can lead to a more engaged experience by the player. Giving the NPC the chance to evolve it's own behaviour that is unpredictable, even by the developers themselves.
+
+### Methodology
+
+To see how agents would adapt to foreign environments, the main focus was the agent's values and how they would change between iterations. These iterations would last 15 seconds each.
+
+The Gas Sphere inflicted 10 damage per second while the agent was inside, with the agents having a total of 100 health. This means they should have enough time within the Gas Sphere to grab the Gas Boxes and retreat.
+
+The primary values recorded for each agent were:
+ * Survival Time: The time the agent was inside of the Gas Zone.
+ * Health Remaining: Health points at the end of the simulation.
+ * Gas Boxes Collected: Number of Gas Boxes retrieved.
+
+Other values collected include:
+ * Speed
+ * Sight
+ * Item Weights (Box, GasBox and other Cows)
