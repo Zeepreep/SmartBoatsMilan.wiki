@@ -7,7 +7,10 @@ For this assignment I'd been tasked with learning about repetitious algorithm tr
 
 The task I had set for myself was seeing how these actors would act when presented with a new objective dense, but poisonous environment. Seeing if they would eventually realize they were dying from the poison and create their own risk-analysis to see if taking chances was worth it.
 
-To do this I introduced 2 new objects into the environment. The first is the 'Gas Sphere', this is the poisonous enviroment that damages the actors every second. The second are the 'Gas Boxes', these boxes spawn in large amounts within the gas sphere, but act the same as regular boxes.
+To do this I introduced 2 new elements into the environment. 
+
+* The first is the 'Gas Sphere', this is the poisonous enviroment that damages the actors every second. 
+* The second are the 'Gas Boxes', these boxes spawn in large amounts within the gas sphere, but act the same as regular boxes.
 
 ### Justification
 
