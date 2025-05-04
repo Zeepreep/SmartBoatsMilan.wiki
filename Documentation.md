@@ -1,1 +1,1 @@
-# ### Smart Boats - Training an Algorithm
+# Smart Boats - Training an Algorithm
