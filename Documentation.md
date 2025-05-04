@@ -58,6 +58,32 @@ I also made 2 seperate scenes, one with 4 small Gas Spheres spread across the fi
 ![MultiSpheres](https://github.com/user-attachments/assets/56825b46-8ee6-4af7-912f-c7e3c063aa13)
 ##
 
+
+### Utility Functions
+
+To evaluate the agents in the simulation, specifically their behaviour within the Gas Sphere, a new method of evaluation had to be created. This function is used to detemine which agents can pass on their traits to the next generation.
+
+The new method encourages survival in the riskier areas and discourages reckless behaviour without reward. Hopefully resulting in them recognizing risk but being able to also see the reward that comes with it.
+
+
+##
+`survivalTimeInGas * healthFactor * 2.0f` 
+
+Rewards survival time in gas, adjusted for remaining health
+
+##
+`+ points + (inGasZone ? points * 0.5f : 0)`
+
+Incentivizes collecting boxes, more so when done in gas
+
+
+##
+`+ (inGasZone && points <= 0 ? -10.0f : 0.0f)`
+
+Penalizes agents who risk gas zones with no payoff
+
+
+
 ### Results
 
 After extensive testing, multiple distinct patterns emerged:
