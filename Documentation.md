@@ -5,12 +5,14 @@ For this assignment I'd been tasked with learning about repetitious algorithm tr
 
 ### New Additions & Objectives 
 
-The task I had set for myself was seeing how these actors would act when presented with a new objective dense, but poisonous environment. Seeing if they would eventually realize they were dying from the poison and create their own risk-analysis to see if taking chances was worth it.
 
-To do this I introduced 2 new elements into the environment. 
+To investigate adaptive behaviours I introduced 2 new elements into the environment. 
 
 * The 'Gas Sphere', this is a hazardous zone that inflicts damage to the agents within it's bounds every second.
 * The 'Gas Boxes', boxes that spawn exclusively within the Gas Sphere, function identically to regular boxes.
+
+The task I had set for myself was seeing how these actors would act when presented with a new objective dense, but poisonous environment. Seeing if they would eventually realize they were dying from the poison and create their own risk-analysis to see if taking chances was worth it.
+
 
 ### Justification
 
