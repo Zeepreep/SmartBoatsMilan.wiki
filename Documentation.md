@@ -53,8 +53,10 @@ The first step I undertook was making the project visually distinct from the nor
 
 I also made 2 seperate scenes, one with 4 small Gas Spheres spread across the field and another with 1 large Gas Sphere in the middle.
 
-![image](https://github.com/user-attachments/assets/161d8a23-01e3-40e2-9ac7-c414fef5425d) ![image](https://github.com/user-attachments/assets/c2d19bc9-f513-446d-b4d1-399dde0f8ca7)
-
+##
+![OneSphere](https://github.com/user-attachments/assets/e56cbb17-0078-451e-88bf-08b6717997c4)
+![MultiSpheres](https://github.com/user-attachments/assets/56825b46-8ee6-4af7-912f-c7e3c063aa13)
+##
 
 ### Results
 
