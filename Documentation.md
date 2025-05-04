@@ -92,7 +92,7 @@ The fitness progression of the agents was tracked for both setups:
  * MultiBubbles Scene (4 GasSpheres spread out)
  * OneBubble Scene (1 large GasSphere in the center)
 
-The following graphs show both the highest fitness during the generation as well as the average fitness at the time over 372 rounds of training.
+The following graphs show both the highest fitness during the generation as well as the average fitness at the time over 372 rounds of training with the same seed.
 
 ![MultiBubbles graph372](https://github.com/user-attachments/assets/82ec44f5-41b2-4042-96da-81aed1f177ca)
 ![OneBubble graph372](https://github.com/user-attachments/assets/831a2ef1-9cc2-43d8-9920-6c4620343661)
