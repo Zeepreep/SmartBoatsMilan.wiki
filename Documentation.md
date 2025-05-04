@@ -16,4 +16,4 @@ The task I had set for myself was seeing how these actors would act when present
 
 ### Justification
 
-Evolutionary algorithms are a fascinating piece of technology that can be used and applied in a large variety of fields. Specifcally for my field of Game Development they are incredibly useful to train Non-Player Characters. If this can be well-implemented it makes the game environment feel a lot more alive, or the gameplay more engaging.
+Evolutionary algorithms are a fascinating element of artificial intelligence, specifcally in my field of Game Development they are incredibly useful to train Non-Player Characters (NPCs). Using algorithms to train more dynamic and responsive NPCs can lead to a more engaged experience by the player. Giving the NPC the chance to evolve it's own behaviour that is unpredictable, even by the developers themselves.
