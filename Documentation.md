@@ -120,3 +120,7 @@ After extensive testing, multiple distinct patterns emerged:
  * **Balanced Agents:** Agents that experienced the Gas Sphere, but didn't take much advantage of the possible rewards. Escaping the area quickly to achieve a balance between survival and their point total.
 
 These patterns were often indicitive of where the species was going as a whole. Sometimes adapting drastically to whichever pattern was seen as successful at the time.
+
+## Conclusion
+
+* **OneBubble** has outperformed the MultiBubble test in creating reliable and better agents consistently. Not only did the winners get significantly better, it showed signs of the average population also growing. This means that this test environment has a stronger chance of evolving the optimal gatherers and survivors.
