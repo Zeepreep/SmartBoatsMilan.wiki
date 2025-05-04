@@ -1,1 +1,1 @@
-Welcome to the SmartBoatsMilan wiki!
+[Documentation](https://github.com/Zeepreep/SmartBoatsMilan/wiki/Documentation)
